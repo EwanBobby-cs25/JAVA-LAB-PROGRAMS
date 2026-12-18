@@ -1,7 +1,3 @@
-// Note: To run with separate packages in jGRASP/CLI:
-// Save Account in transaction/Account.java (with: package transaction;)
-// Save ReportGenerator in reports/ReportGenerator.java (with: package reports; import transaction.Account;)
-// Save P04_BankPackagesAccount in default folder (with: import transaction.Account; import reports.ReportGenerator;)
 
 class Account {
     private String accountNumber;
@@ -46,7 +42,7 @@ class ReportGenerator {
     }
 }
 
-public class P04_BankPackagesAccount {
+public class BankPackagesAccount {
     public static void main(String[] args) {
         Account acc = new Account("SB100245", 5000.0);
         acc.deposit(2500.0);
